@@ -38,7 +38,7 @@ h3 { color: var(--ink); font-size: 18px; margin: 26px 0 6px; }
 .hero-stage { position: relative; height: 620px; }
 .hero-stage::before { content: ''; position: absolute; inset: 10% 0; background: radial-gradient(closest-side, rgba(198,113,57,.28), transparent 70%); filter: blur(8px); }
 .phone { position: absolute; width: 264px; border-radius: 34px; border: 7px solid #2E2B25; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.55); background: #141311; }
-.phone img { display: block; width: 100%; }
+.phone img { display: block; width: 100%; height: auto; }
 .phone.front { right: 4px; top: 40px; z-index: 2; transform: rotate(3deg); }
 .phone.back { right: 190px; top: 90px; z-index: 1; transform: rotate(-7deg); opacity: .85; }
 @media (max-width: 860px) {
@@ -72,3 +72,9 @@ body { overflow-x: hidden; }
 .sample-info b { color: var(--ink); font-size: 15.5px; }
 .sample-info span { font-size: 13.5px; color: var(--ink2); }
 .sample audio { width: 100%; margin-top: 4px; }
+
+/* store badges: App Store live; .store-soon hides the Google Play badge until the listing is public */
+.store { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 22px; }
+.store-badge img { display: block; height: 47px; width: auto; }
+.store-soon { display: none; }
+.store-note { font-size: 13.5px; color: var(--ink3); }
