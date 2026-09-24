@@ -73,8 +73,7 @@ body { overflow-x: hidden; }
 .sample-info span { font-size: 13.5px; color: var(--ink2); }
 .sample audio { width: 100%; margin-top: 4px; }
 
-/* store badges: App Store live; .store-soon hides the Google Play badge until the listing is public */
+/* store badges: App Store + Google Play live since 22 Sep 2026 */
 .store { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 22px; }
 .store-badge img { display: block; height: 47px; width: auto; }
-.store-soon { display: none; }
 .store-note { font-size: 13.5px; color: var(--ink3); }
