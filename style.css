@@ -81,3 +81,12 @@ body { overflow-x: hidden; }
 /* 27 Nov 2026: the wordmark is no longer the h1; the h1 says what Earshot does */
 .hero-copy .word { margin: 18px 0 6px; line-height: 1.1; }
 h1.claim { font-size: 24px; font-weight: 600; line-height: 1.3; color: var(--ink); margin: 6px 0 8px; max-width: 480px; }
+
+blockquote.script { margin: 14px 0 6px; padding: 18px 20px; background: var(--surface); border-left: 3px solid var(--ink3); border-radius: 0 14px 14px 0; font-size: 15.5px; line-height: 1.6; color: var(--ink2); font-style: italic; }
+p.note { font-size: 14px; color: var(--ink3); margin-top: 6px; }
+table.cmp { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; }
+table.cmp th, table.cmp td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--surface); color: var(--ink2); }
+table.cmp th { color: var(--ink); font-size: 15px; }
+table.cmp td:first-child { color: var(--ink3); white-space: nowrap; }
+ol { padding-left: 22px; margin: 8px 0; }
+ol li { margin-bottom: 8px; }
